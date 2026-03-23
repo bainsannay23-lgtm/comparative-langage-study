@@ -1,4 +1,3 @@
-# comparative-langage-study
 # Student Registration Status Checker
 
 ## Purpose of the Project
